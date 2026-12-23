@@ -1,0 +1,46 @@
+[versions]
+agp = "9.5.3"
+kotlin = "2.5.0"
+ksp = "2.3.16"
+composeBom = "2026.12.00"
+camera = "1.7.0"
+room = "2.8.5"
+
+[libraries]
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+compose-material3 = { module = "androidx.compose.material3:material3" }
+compose-navigation-suite = { module = "androidx.compose.material3:material3-adaptive-navigation-suite" }
+compose-icons = { module = "androidx.compose.material:material-icons-extended", version = "1.7.8" }
+activity-compose = { module = "androidx.activity:activity-compose", version = "1.13.1" }
+core-ktx = { module = "androidx.core:core-ktx", version = "1.20.0" }
+core-splashscreen = { module = "androidx.core:core-splashscreen", version = "1.2.0" }
+lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version = "2.11.1" }
+lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version = "2.11.1" }
+navigation-compose = { module = "androidx.navigation:navigation-compose", version = "2.10.2" }
+camera-camera2 = { module = "androidx.camera:camera-camera2", version.ref = "camera" }
+camera-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "camera" }
+camera-view = { module = "androidx.camera:camera-view", version.ref = "camera" }
+room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+datastore = { module = "androidx.datastore:datastore-preferences", version = "1.3.0" }
+mlkit-barcode = { module = "com.google.mlkit:barcode-scanning", version = "17.3.0" }
+mlkit-text = { module = "com.google.mlkit:text-recognition", version = "16.0.1" }
+mlkit-text-devanagari = { module = "com.google.mlkit:text-recognition-devanagari", version = "16.0.1" }
+mlkit-document-scanner = { module = "com.google.android.gms:play-services-mlkit-document-scanner", version = "16.0.0" }
+zxing = { module = "com.google.zxing:core", version = "3.6.0" }
+coil = { module = "io.coil-kt.coil3:coil-compose", version = "3.7.0" }
+pdfbox = { module = "com.tom-roush:pdfbox-android", version = "2.0.27.0" }
+bouncycastle-prov = { module = "org.bouncycastle:bcprov-jdk15to18", version = "1.87" }
+bouncycastle-pkix = { module = "org.bouncycastle:bcpkix-jdk15to18", version = "1.87" }
+bouncycastle-util = { module = "org.bouncycastle:bcutil-jdk15to18", version = "1.87" }
+androidx-test-runner = { module = "androidx.test:runner", version = "1.7.0" }
+androidx-test-junit = { module = "androidx.test.ext:junit", version = "1.3.0" }
+junit = { module = "junit:junit", version = "4.13.2" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }

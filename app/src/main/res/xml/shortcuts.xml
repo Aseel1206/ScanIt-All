@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="code" android:icon="@drawable/ic_scan" android:shortcutShortLabel="@string/shortcut_code">
+        <intent android:action="com.scanitall.app.SCAN_CODE" android:targetPackage="com.scanitall.app" android:targetClass="com.scanitall.app.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="text" android:icon="@drawable/ic_text" android:shortcutShortLabel="@string/shortcut_text">
+        <intent android:action="com.scanitall.app.SCAN_TEXT" android:targetPackage="com.scanitall.app" android:targetClass="com.scanitall.app.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="document" android:icon="@drawable/ic_document" android:shortcutShortLabel="@string/shortcut_document">
+        <intent android:action="com.scanitall.app.SCAN_DOCUMENT" android:targetPackage="com.scanitall.app" android:targetClass="com.scanitall.app.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="create" android:icon="@drawable/ic_create" android:shortcutShortLabel="@string/shortcut_create">
+        <intent android:action="com.scanitall.app.CREATE" android:targetPackage="com.scanitall.app" android:targetClass="com.scanitall.app.MainActivity" />
+    </shortcut>
+</shortcuts>

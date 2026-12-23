@@ -1,0 +1,14 @@
+*.iml
+.gradle/
+.kotlin/
+build/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+/.idea/
+# NOTE: never ignore /app/ or /gradle/ - that is the app's source code and build setup.

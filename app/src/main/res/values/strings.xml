@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScanIt All</string>
+    <string name="tile_label">Scan a code</string>
+    <string name="share_image_label">Scan this image</string>
+    <string name="share_text_label">Make a QR code</string>
+    <string name="open_pdf_label">Edit PDF</string>
+    <string name="shortcut_code">Scan a code</string>
+    <string name="shortcut_text">Scan text</string>
+    <string name="shortcut_document">Scan a document</string>
+    <string name="shortcut_create">Create a code</string>
+</resources>
